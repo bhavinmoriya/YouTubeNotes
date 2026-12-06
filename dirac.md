@@ -55,25 +55,25 @@ Hence $k = n$, and $C$ is a Hamiltonian cycle. $\blacksquare$
 
 ---
 
-## (c) Video Script (2 minutes)
-
-**🎯 Hook — 0:00–0:15**
-"One of the oldest questions in graph theory: when does a network guarantee a loop visiting every point exactly once? In 1952, Dirac gave a shockingly simple answer: just make sure every point is connected to at least half of everything."
-
-**📋 Problem Setup — 0:15–1:15**
-- Define the graph $G$ on $n \geq 3$ vertices, minimum degree $\delta(G) \geq n/2$ (0:15–0:35).
-- Show a quick visual: complete graph works; sparse chain of two cliques joined by one edge fails, because the bridge endpoints have low degree (0:35–0:55).
-- State the claim: under this degree condition, a Hamiltonian cycle *must* exist. "No clever construction needed — it's forced" (0:55–1:15).
-
-**🔍 Solution Walkthrough — 1:15–2:00**
-- Take a longest path $P = v_1 \cdots v_k$; both endpoints' neighbors lie on it (1:15–1:30).
-- Two sets $A, B$ of "forward" and "backward" neighbor indices, each of size at least $n/2$; pigeonhole: they overlap (1:30–1:45).
-- Overlap gives the rotation trick, closing the path into a cycle; connectivity forces $k = n$. Done (1:45–2:00).
-
-**💡 Takeaway — 2:00–2:15**
-"Dirac's proof shows a master pattern: extremal choices plus a pigeonhole overlap turn local density into a global structure. The same rotation argument powers Ore's theorem and graph closure theory. Local conditions, global consequences."
-
-*(Trim the setup example if you run long — the walkthrough is the priority.)*
+<!-- ## (c) Video Script (2 minutes) -->
+<!--  -->
+<!-- **🎯 Hook — 0:00–0:15** -->
+<!-- "One of the oldest questions in graph theory: when does a network guarantee a loop visiting every point exactly once? In 1952, Dirac gave a shockingly simple answer: just make sure every point is connected to at least half of everything." -->
+<!--  -->
+<!-- **📋 Problem Setup — 0:15–1:15** -->
+<!-- - Define the graph $G$ on $n \geq 3$ vertices, minimum degree $\delta(G) \geq n/2$ (0:15–0:35). -->
+<!-- - Show a quick visual: complete graph works; sparse chain of two cliques joined by one edge fails, because the bridge endpoints have low degree (0:35–0:55). -->
+<!-- - State the claim: under this degree condition, a Hamiltonian cycle *must* exist. "No clever construction needed — it's forced" (0:55–1:15). -->
+<!--  -->
+<!-- **🔍 Solution Walkthrough — 1:15–2:00** -->
+<!-- - Take a longest path $P = v_1 \cdots v_k$; both endpoints' neighbors lie on it (1:15–1:30). -->
+<!-- - Two sets $A, B$ of "forward" and "backward" neighbor indices, each of size at least $n/2$; pigeonhole: they overlap (1:30–1:45). -->
+<!-- - Overlap gives the rotation trick, closing the path into a cycle; connectivity forces $k = n$. Done (1:45–2:00). -->
+<!--  -->
+<!-- **💡 Takeaway — 2:00–2:15** -->
+<!-- "Dirac's proof shows a master pattern: extremal choices plus a pigeonhole overlap turn local density into a global structure. The same rotation argument powers Ore's theorem and graph closure theory. Local conditions, global consequences." -->
+<!--  -->
+<!-- *(Trim the setup example if you run long — the walkthrough is the priority.)* -->
 
 ---
 
